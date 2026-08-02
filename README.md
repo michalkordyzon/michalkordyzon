@@ -15,7 +15,6 @@
  
  
 ## 💾 You will find my interests and activitties here: 
-- https://mlog.space/
 - https://michalkordyzon.github.io/
 
 
