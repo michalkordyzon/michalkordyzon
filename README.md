@@ -8,17 +8,20 @@
 </p>
 
 
-## 🔭 Currently I’m working on:
-- AI engineering & data science using [Granite models](https://huggingface.co/ibm-granite) and [Bob](https://bob.ibm.com/)
-- data pipelines, integration and governance on: [ibm watsonx.data](https://github.com/IBM/watsonx-data)
+## Currently I’m working on:
+- AI engineering & data science projects
+- data layer (pipelines, integrations, data governance
 
+## Where I build my expertise (-5, +5 years):
+- Pytorch
+- [ibm watsonx.data](https://github.com/IBM/watsonx-data)
+- Qiskit & IBM Quantum
  
- 
-## 💾 You will find my interests and activitties here: 
-- https://michalkordyzon.github.io/
+## 💾 My interests & recent work:
+- [my blog](https://michalkordyzon.github.io/)
 
 
-## 📫 How to reach me:
+## How to reach me:
 <https://www.linkedin.com/in/michalkordyzon/>
 
 
