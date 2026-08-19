@@ -15,7 +15,6 @@
 ## Where I build my expertise (-5, +5 years):
 - [Pytorch](https://pytorch.org/)
 - [ibm watsonx.data](https://github.com/IBM/watsonx-data)
-- [Qiskit](https://www.ibm.com/quantum/qiskit) & [IBM Quantum Cloud](https://quantum.cloud.ibm.com/)
  
 ## 💾 My interests & recent work:
 - [my blog](https://michalkordyzon.github.io/)
