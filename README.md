@@ -7,19 +7,15 @@
     <img src="https://readme-typing-svg.demolab.com/?lines=Data%20Scientist%20and%20AI%20Engineer;Lifelong%20learner,%20ML%20builder;ML%20from%20theory%20to%20reality;ML%20for%20algorithmic%20trading;Data,%20reasoning,%20and%20ML%20mastery&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" /></a>
 </p>
 
-
-## Currently I’m working on:
-- AI engineering & data science projects
-- data layer (pipelines, integrations, data governance
-
-## Where I am buildng my expertise (2025-today):
+## Where I am currently buildng my expertise (2025-today):
 - Machine Learning, Pytorch, JAX.
 - [ibm watsonx.data](https://github.com/IBM/watsonx-data)
 
-## Myprevious efforts (2018-2025):
+## My previous efforts (2018-2025):
 - Data Science, , convolutional networks, BERT.
-- Python, SciKit-Learn, Pandas,
+- Python, SciKit-Learn, Pandas.
 - 
+  
 ## 💾 My interests & recent work:
 - [my blog](https://michalkordyzon.github.io/)
 
