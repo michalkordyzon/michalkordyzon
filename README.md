@@ -12,10 +12,14 @@
 - AI engineering & data science projects
 - data layer (pipelines, integrations, data governance
 
-## Where I build my expertise (-5, +5 years):
+## Where I am buildng my expertise (2025-today):
 - Machine Learning, Pytorch, JAX.
 - [ibm watsonx.data](https://github.com/IBM/watsonx-data)
- 
+
+## Myprevious efforts (2018-2025):
+- Data Science, , convolutional networks, BERT.
+- Python, SciKit-Learn, Pandas,
+- 
 ## 💾 My interests & recent work:
 - [my blog](https://michalkordyzon.github.io/)
 
