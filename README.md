@@ -12,7 +12,7 @@
 - [ibm watsonx.data](https://github.com/IBM/watsonx-data)
 
 ## My previous efforts (2018-2025):
-- Data Science, , convolutional networks, BERT.
+- Data Science, convolutional networks, BERT.
 - Python, SciKit-Learn, Pandas.
 - Maximo Visual Inspection, watsonx explainability tools, and more of IBM software.
 
