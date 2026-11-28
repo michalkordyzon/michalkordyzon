@@ -15,6 +15,7 @@
 - Data Science, convolutional networks, BERT.
 - Python, SciKit-Learn, Pandas.
 - Maximo Visual Inspection, watsonx explainability tools, and more of IBM software.
+- IBM Qiskit framework
 
   
 ## 💾 My interests & recent work:
