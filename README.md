@@ -14,7 +14,7 @@
 ## My previous efforts (2018-2025):
 - Data Science, , convolutional networks, BERT.
 - Python, SciKit-Learn, Pandas.
-- 
+
   
 ## 💾 My interests & recent work:
 - [my blog](https://michalkordyzon.github.io/)
