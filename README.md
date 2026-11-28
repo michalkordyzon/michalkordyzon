@@ -13,7 +13,7 @@
 - data layer (pipelines, integrations, data governance
 
 ## Where I build my expertise (-5, +5 years):
-- [Pytorch](https://pytorch.org/)
+- Machine Learning, Pytorch, JAX.
 - [ibm watsonx.data](https://github.com/IBM/watsonx-data)
  
 ## 💾 My interests & recent work:
