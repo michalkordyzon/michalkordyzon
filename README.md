@@ -12,6 +12,7 @@
 - [ibm watsonx.data](https://github.com/IBM/watsonx-data)
 
 ## My previous efforts/projects (2018-2025):
+- algorithmic trading
 - Data Science, convolutional networks, BERT.
 - Python, SciKit-Learn, Pandas.
 - Maximo Visual Inspection, watsonx explainability tools, and more of IBM software.
