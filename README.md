@@ -13,7 +13,7 @@
 
 ## My previous efforts/projects (2018-2025):
 - algorithmic trading
-- ML, Data Science
+- data science, convolutional networks
 - Python, SciKit-Learn, Pandas.
 - Maximo Visual Inspection, watsonx explainability tools, and more of IBM software.
 - IBM Qiskit framework
