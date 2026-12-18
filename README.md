@@ -9,7 +9,7 @@
 
 ## Where I am currently buildng my expertise (2025-today):
 - Machine Learning, Pytorch, JAX.
-- Quantum Developer, Qiskit
+- [Quantum Developer](https://quantum.cloud.ibm.com/), [Qiskit](https://www.ibm.com/quantum/qiskit)
 - [IBM watsonx.data](https://www.ibm.com/products/watsonx-data)
 
 ## My previous efforts/projects (2018-2025):
